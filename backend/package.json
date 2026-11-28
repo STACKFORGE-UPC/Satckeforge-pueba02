@@ -1,0 +1,16 @@
+{
+  "name": "stackforge-backend",
+  "version": "1.0.0",
+  "description": "API REST de Anal\u00edtica Educativa y Alertas Tempranas basada en xAPI-Edu-Data",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node init && node src/server.js",
+    "dev": "node init && node --watch src/server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "csv-parse": "^5.6.0",
+    "express": "^4.21.2"
+  }
+}
